@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Confirmed | BookNest</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            <i class="fa-solid fa-book-open"></i>
+            BookNest
+        </a>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="products.html">Books</a>
+            </li>
+
+            <li>
+                <a href="wishlist.html">Wishlist</a>
+            </li>
+
+            <li>
+                <a href="cart.html">Cart</a>
+            </li>
+
+        </ul>
+
+        <div class="nav-icons">
+
+            <a href="wishlist.html">
+                <i class="fa-regular fa-heart"></i>
+            </a>
+
+            <a href="cart.html" class="cart-icon">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cart-count">0</span>
+
+            </a>
+
+            <a href="login.html">
+                <i class="fa-regular fa-user"></i>
+            </a>
+
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+    </nav>
+
+</header>
+
+
+<!-- ORDER CONFIRMATION -->
+
+<main class="confirmation-section">
+
+    <div class="confirmation-container">
+
+        <div class="success-icon">
+
+            <i class="fa-solid fa-check"></i>
+
+        </div>
+
+        <p class="confirmation-label">
+            THANK YOU FOR SHOPPING WITH BOOKNEST
+        </p>
+
+        <h1>
+            Your Order is Confirmed!
+        </h1>
+
+        <p class="confirmation-text">
+            Your order has been successfully placed.
+            We'll send your books to the address you provided.
+        </p>
+
+
+        <!-- ORDER INFORMATION -->
+
+        <div class="order-info-card">
+
+            <div class="order-info-row">
+
+                <span>
+                    Order Number
+                </span>
+
+                <strong id="order-id">
+                    --
+                </strong>
+
+            </div>
+
+            <div class="order-info-row">
+
+                <span>
+                    Order Date
+                </span>
+
+                <strong id="order-date">
+                    --
+                </strong>
+
+            </div>
+
+            <div class="order-info-row">
+
+                <span>
+                    Payment Method
+                </span>
+
+                <strong id="order-payment">
+                    --
+                </strong>
+
+            </div>
+
+            <div class="order-info-row">
+
+                <span>
+                    Total Amount
+                </span>
+
+                <strong id="order-total">
+                    ₹0
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <!-- CUSTOMER -->
+
+        <div class="customer-card">
+
+            <h2>
+                Delivery Details
+            </h2>
+
+            <p id="customer-name">
+                --
+            </p>
+
+            <p id="customer-address">
+                --
+            </p>
+
+            <p id="customer-phone">
+                --
+            </p>
+
+        </div>
+
+
+        <!-- BUTTONS -->
+
+        <div class="confirmation-buttons">
+
+            <a href="products.html"
+               class="continue-shopping-btn">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                Continue Shopping
+
+            </a>
+
+            <a href="order-tracking.html"
+               class="track-order-btn">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                Track Order
+
+            </a>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+
+            <a href="index.html" class="logo">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                BookNest
+
+            </a>
+
+            <p>
+                Discover books, explore stories,
+                and find your next great read.
+            </p>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Books
+            </a>
+
+            <a href="wishlist.html">
+                Wishlist
+            </a>
+
+            <a href="cart.html">
+                Cart
+            </a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>
+                Customer Service
+            </h3>
+
+            <a href="#">
+                Contact Us
+            </a>
+
+            <a href="#">
+                Returns
+            </a>
+
+            <a href="order-tracking.html">
+                Track Order
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 BookNest. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="order-confirmation.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

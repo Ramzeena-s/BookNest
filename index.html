@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookNest | Discover Your Next Great Read</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-book-open"></i>
+                BookNest
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Books</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <a href="products.html" title="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <a href="wishlist.html" title="Wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                </a>
+
+                <a href="cart.html" class="cart-icon" title="Cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cart-count">0</span>
+                </a>
+
+                <a href="login.html" title="Login">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+            </div>
+
+            <button class="menu-toggle" id="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="hero-subtitle">
+                    WELCOME TO BOOKNEST
+                </p>
+
+                <h1>
+                    Discover Your
+                    <span>Next Great Read</span>
+                </h1>
+
+                <p class="hero-text">
+                    Explore thousands of books, discover new authors,
+                    and find stories that stay with you forever.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="products.html" class="btn primary-btn">
+                        Shop Books
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#categories" class="btn secondary-btn">
+                        Explore Categories
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <div class="book-stack">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ================= CATEGORIES ================= -->
+        <section class="categories section" id="categories">
+
+            <div class="section-heading">
+                <p>EXPLORE OUR COLLECTION</p>
+                <h2>Shop by Category</h2>
+                <span>
+                    Find the perfect book for every mood and every moment.
+                </span>
+            </div>
+
+            <div class="category-grid">
+
+                <a href="products.html?category=fiction" class="category-card">
+                    <div class="category-icon">
+                        <i class="fa-solid fa-book"></i>
+                    </div>
+
+                    <h3>Fiction</h3>
+
+                    <p>
+                        Stories that take you to another world.
+                    </p>
+
+                    <span class="category-link">
+                        Explore <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+
+                <a href="products.html?category=non-fiction" class="category-card">
+                    <div class="category-icon">
+                        <i class="fa-solid fa-lightbulb"></i>
+                    </div>
+
+                    <h3>Non-Fiction</h3>
+
+                    <p>
+                        Learn, grow and discover something new.
+                    </p>
+
+                    <span class="category-link">
+                        Explore <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+
+                <a href="products.html?category=children" class="category-card">
+                    <div class="category-icon">
+                        <i class="fa-solid fa-child"></i>
+                    </div>
+
+                    <h3>Children's Books</h3>
+
+                    <p>
+                        Wonderful stories for young readers.
+                    </p>
+
+                    <span class="category-link">
+                        Explore <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+
+                <a href="products.html?category=stationery" class="category-card">
+                    <div class="category-icon">
+                        <i class="fa-solid fa-pen"></i>
+                    </div>
+
+                    <h3>Stationery</h3>
+
+                    <p>
+                        Beautiful essentials for your everyday creativity.
+                    </p>
+
+                    <span class="category-link">
+                        Explore <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FEATURED BOOKS ================= -->
+        <section class="featured section">
+
+            <div class="section-heading">
+
+                <p>OUR COLLECTION</p>
+
+                <h2>Featured Books</h2>
+
+                <span>
+                    Handpicked books our readers love.
+                </span>
+
+            </div>
+
+            <div class="book-grid" id="featured-books">
+
+                <!-- Book 1 -->
+                <article class="book-card">
+
+                    <div class="book-image">
+                        <div class="book-placeholder">
+                            <i class="fa-solid fa-book"></i>
+                        </div>
+
+                        <button class="wishlist-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="book-info">
+
+                        <p class="book-category">Fiction</p>
+
+                        <h3>The Midnight Library</h3>
+
+                        <p class="author">
+                            Matt Haig
+                        </p>
+
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+
+                            <span>(245)</span>
+                        </div>
+
+                        <div class="book-bottom">
+
+                            <span class="price">
+                                ₹499
+                            </span>
+
+                            <button class="add-cart-btn">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                Add
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Book 2 -->
+                <article class="book-card">
+
+                    <div class="book-image">
+                        <div class="book-placeholder">
+                            <i class="fa-solid fa-book"></i>
+                        </div>
+
+                        <button class="wishlist-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="book-info">
+
+                        <p class="book-category">Self-Help</p>
+
+                        <h3>Atomic Habits</h3>
+
+                        <p class="author">
+                            James Clear
+                        </p>
+
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+
+                            <span>(512)</span>
+                        </div>
+
+                        <div class="book-bottom">
+
+                            <span class="price">
+                                ₹599
+                            </span>
+
+                            <button class="add-cart-btn">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                Add
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Book 3 -->
+                <article class="book-card">
+
+                    <div class="book-image">
+                        <div class="book-placeholder">
+                            <i class="fa-solid fa-book"></i>
+                        </div>
+
+                        <button class="wishlist-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="book-info">
+
+                        <p class="book-category">Fantasy</p>
+
+                        <h3>Harry Potter</h3>
+
+                        <p class="author">
+                            J.K. Rowling
+                        </p>
+
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+
+                            <span>(389)</span>
+                        </div>
+
+                        <div class="book-bottom">
+
+                            <span class="price">
+                                ₹699
+                            </span>
+
+                            <button class="add-cart-btn">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                Add
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Book 4 -->
+                <article class="book-card">
+
+                    <div class="book-image">
+                        <div class="book-placeholder">
+                            <i class="fa-solid fa-book"></i>
+                        </div>
+
+                        <button class="wishlist-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="book-info">
+
+                        <p class="book-category">Romance</p>
+
+                        <h3>It Ends with Us</h3>
+
+                        <p class="author">
+                            Colleen Hoover
+                        </p>
+
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+
+                            <span>(421)</span>
+                        </div>
+
+                        <div class="book-bottom">
+
+                            <span class="price">
+                                ₹549
+                            </span>
+
+                            <button class="add-cart-btn">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                Add
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="view-all">
+                <a href="products.html" class="btn primary-btn">
+                    View All Books
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+        <section class="about section" id="about">
+
+            <div class="about-image">
+                <div class="about-placeholder">
+                    <i class="fa-solid fa-book-open-reader"></i>
+                </div>
+            </div>
+
+            <div class="about-content">
+
+                <p class="section-label">
+                    ABOUT BOOKNEST
+                </p>
+
+                <h2>
+                    A Place Where
+                    <span>Stories Come Alive</span>
+                </h2>
+
+                <p>
+                    At BookNest, we believe every reader has a story
+                    waiting to be discovered. Our collection brings
+                    together timeless classics, exciting new releases,
+                    inspiring non-fiction and wonderful children's books.
+                </p>
+
+                <p>
+                    Whether you're looking for your next adventure,
+                    learning something new, or choosing a thoughtful
+                    gift, BookNest is here to help you find it.
+                </p>
+
+                <a href="#" class="btn primary-btn">
+                    Learn More
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= NEWSLETTER ================= -->
+        <section class="newsletter">
+
+            <div class="newsletter-content">
+
+                <i class="fa-regular fa-envelope"></i>
+
+                <h2>
+                    Stay in the Story
+                </h2>
+
+                <p>
+                    Subscribe to receive new book releases,
+                    special offers and reading recommendations.
+                </p>
+
+                <form class="newsletter-form">
+
+                    <input
+                        type="email"
+                        placeholder="Enter your email address"
+                        required
+                    >
+
+                    <button type="submit">
+                        Subscribe
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer" id="contact">
+
+        <div class="footer-container">
+
+            <div class="footer-column">
+
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-book-open"></i>
+                    BookNest
+                </a>
+
+                <p>
+                    Discover books, explore stories,
+                    and find your next great read.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="products.html">Books</a>
+                <a href="wishlist.html">Wishlist</a>
+                <a href="cart.html">Cart</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Categories</h3>
+
+                <a href="products.html?category=fiction">Fiction</a>
+                <a href="products.html?category=non-fiction">Non-Fiction</a>
+                <a href="products.html?category=children">Children's Books</a>
+                <a href="products.html?category=stationery">Stationery</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Customer Service</h3>
+
+                <a href="#">Contact Us</a>
+                <a href="#">Shipping & Delivery</a>
+                <a href="#">Returns</a>
+                <a href="order-tracking.html">Track Order</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 BookNest. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

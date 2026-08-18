@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Wishlist | BookNest</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+
+<body>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <!-- LOGO -->
+
+            <a href="index.html" class="logo">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                BookNest
+
+            </a>
+
+
+            <!-- NAVIGATION -->
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="products.html">
+                        Books
+                    </a>
+                </li>
+
+                <li>
+                    <a href="index.html#categories">
+                        Categories
+                    </a>
+                </li>
+
+                <li>
+                    <a href="index.html#about">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a href="index.html#contact">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+
+            <!-- NAV ICONS -->
+
+            <div class="nav-icons">
+
+                <a href="products.html"
+                   title="Search">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </a>
+
+
+                <a href="wishlist.html"
+                   title="Wishlist">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                </a>
+
+
+                <a href="cart.html"
+                   class="cart-icon"
+                   title="Cart">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <span id="cart-count">
+                        0
+                    </span>
+
+                </a>
+
+
+                <a href="login.html"
+                   title="Login">
+
+                    <i class="fa-regular fa-user"></i>
+
+                </a>
+
+            </div>
+
+
+            <!-- MOBILE MENU -->
+
+            <button class="menu-toggle"
+                    id="menu-toggle">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- ================= PAGE HEADER ================= -->
+
+    <section class="page-header">
+
+        <div>
+
+            <p>
+                BOOKNEST
+            </p>
+
+            <h1>
+                My Wishlist
+            </h1>
+
+            <span>
+                Save the books you love and come back to them later.
+            </span>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= WISHLIST ================= -->
+
+    <main class="wishlist-section">
+
+        <div class="wishlist-container">
+
+
+            <!-- WISHLIST HEADING -->
+
+            <div class="wishlist-heading">
+
+                <div>
+
+                    <h2>
+                        Saved Books
+                    </h2>
+
+                    <span id="wishlist-count">
+                        0 books
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- WISHLIST PRODUCTS -->
+
+            <div id="wishlist-items"
+                 class="book-grid">
+
+                <!-- Wishlist books will be inserted here -->
+
+            </div>
+
+
+
+            <!-- ================= EMPTY WISHLIST ================= -->
+
+            <div id="empty-wishlist"
+                 class="empty-wishlist">
+
+                <div class="empty-wishlist-icon">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                </div>
+
+                <h2>
+                    Your Wishlist is Empty
+                </h2>
+
+                <p>
+                    Save your favorite books here
+                    and find them whenever you want.
+                </p>
+
+                <a href="products.html"
+                   class="btn primary-btn">
+
+                    Explore Books
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+
+            <!-- ABOUT -->
+
+            <div class="footer-column">
+
+                <a href="index.html"
+                   class="logo">
+
+                    <i class="fa-solid fa-book-open"></i>
+
+                    BookNest
+
+                </a>
+
+                <p>
+                    Discover books, explore stories,
+                    and find your next great read.
+                </p>
+
+
+                <div class="social-links">
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-column">
+
+                <h3>
+                    Quick Links
+                </h3>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="products.html">
+                    Books
+                </a>
+
+                <a href="wishlist.html">
+                    Wishlist
+                </a>
+
+                <a href="cart.html">
+                    Cart
+                </a>
+
+            </div>
+
+
+
+            <!-- CATEGORIES -->
+
+            <div class="footer-column">
+
+                <h3>
+                    Categories
+                </h3>
+
+                <a href="products.html?category=fiction">
+                    Fiction
+                </a>
+
+                <a href="products.html?category=non-fiction">
+                    Non-Fiction
+                </a>
+
+                <a href="products.html?category=children">
+                    Children's Books
+                </a>
+
+                <a href="products.html?category=stationery">
+                    Stationery
+                </a>
+
+            </div>
+
+
+
+            <!-- CUSTOMER SERVICE -->
+
+            <div class="footer-column">
+
+                <h3>
+                    Customer Service
+                </h3>
+
+                <a href="#">
+                    Contact Us
+                </a>
+
+                <a href="#">
+                    Shipping & Delivery
+                </a>
+
+                <a href="#">
+                    Returns
+                </a>
+
+                <a href="order-tracking.html">
+                    Track Order
+                </a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 BookNest. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="products.js"></script>
+
+    <script src="wishlist.js"></script>
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

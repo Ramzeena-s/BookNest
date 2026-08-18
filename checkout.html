@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | BookNest</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            <i class="fa-solid fa-book-open"></i>
+            BookNest
+        </a>
+
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="products.html">Books</a>
+            </li>
+
+            <li>
+                <a href="index.html#categories">Categories</a>
+            </li>
+
+            <li>
+                <a href="index.html#about">About</a>
+            </li>
+
+            <li>
+                <a href="index.html#contact">Contact</a>
+            </li>
+
+        </ul>
+
+
+        <div class="nav-icons">
+
+            <a href="products.html">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </a>
+
+            <a href="wishlist.html">
+                <i class="fa-regular fa-heart"></i>
+            </a>
+
+            <a href="cart.html" class="cart-icon">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cart-count">0</span>
+
+            </a>
+
+            <a href="login.html">
+                <i class="fa-regular fa-user"></i>
+            </a>
+
+        </div>
+
+
+        <button class="menu-toggle" id="menu-toggle">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+    </nav>
+
+</header>
+
+
+
+<!-- ================= PAGE HEADER ================= -->
+
+<section class="page-header">
+
+    <p>BOOKNEST</p>
+
+    <h1>Checkout</h1>
+
+    <span>Complete your order securely.</span>
+
+</section>
+
+
+
+<!-- ================= CHECKOUT ================= -->
+
+<main class="checkout-section">
+
+    <form id="checkout-form">
+
+        <div class="checkout-container">
+
+
+            <!-- ================= LEFT ================= -->
+
+            <div class="checkout-left">
+
+
+                <!-- CUSTOMER INFORMATION -->
+
+                <div class="checkout-card">
+
+                    <div class="checkout-card-heading">
+
+                        <span class="checkout-number">
+                            01
+                        </span>
+
+                        <div>
+
+                            <h2>Customer Information</h2>
+
+                            <p>
+                                Enter your contact information.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="checkout-grid">
+
+
+                        <div class="form-group">
+
+                            <label for="checkout-name">
+                                Full Name *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="checkout-name"
+                                placeholder="Enter your full name"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="checkout-email">
+                                Email Address *
+                            </label>
+
+                            <input
+                                type="email"
+                                id="checkout-email"
+                                placeholder="Enter your email"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="checkout-phone">
+                                Phone Number *
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="checkout-phone"
+                                placeholder="Enter your phone number"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SHIPPING ADDRESS -->
+
+                <div class="checkout-card">
+
+                    <div class="checkout-card-heading">
+
+                        <span class="checkout-number">
+                            02
+                        </span>
+
+                        <div>
+
+                            <h2>Shipping Address</h2>
+
+                            <p>
+                                Where should we deliver your books?
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="checkout-grid">
+
+
+                        <div class="form-group full-width">
+
+                            <label for="address">
+                                Address *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="address"
+                                placeholder="House / Street / Area"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="city">
+                                City *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="city"
+                                placeholder="City"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="state">
+                                State *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="state"
+                                placeholder="State"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="pincode">
+                                PIN Code *
+                            </label>
+
+                            <input
+                                type="text"
+                                id="pincode"
+                                placeholder="6-digit PIN code"
+                                maxlength="6"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- DELIVERY -->
+
+                <div class="checkout-card">
+
+                    <div class="checkout-card-heading">
+
+                        <span class="checkout-number">
+                            03
+                        </span>
+
+                        <div>
+
+                            <h2>Delivery Method</h2>
+
+                            <p>
+                                Choose your preferred delivery option.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="delivery-options">
+
+
+                        <label class="delivery-option">
+
+                            <input
+                                type="radio"
+                                name="delivery"
+                                value="standard"
+                                checked
+                            >
+
+                            <div class="delivery-content">
+
+                                <div>
+
+                                    <strong>
+                                        Standard Delivery
+                                    </strong>
+
+                                    <span>
+                                        4–7 business days
+                                    </span>
+
+                                </div>
+
+                                <strong>
+                                    ₹50
+                                </strong>
+
+                            </div>
+
+                        </label>
+
+
+                        <label class="delivery-option">
+
+                            <input
+                                type="radio"
+                                name="delivery"
+                                value="express"
+                            >
+
+                            <div class="delivery-content">
+
+                                <div>
+
+                                    <strong>
+                                        Express Delivery
+                                    </strong>
+
+                                    <span>
+                                        1–3 business days
+                                    </span>
+
+                                </div>
+
+                                <strong>
+                                    ₹100
+                                </strong>
+
+                            </div>
+
+                        </label>
+
+
+                        <label class="delivery-option">
+
+                            <input
+                                type="radio"
+                                name="delivery"
+                                value="free"
+                            >
+
+                            <div class="delivery-content">
+
+                                <div>
+
+                                    <strong>
+                                        Free Delivery
+                                    </strong>
+
+                                    <span>
+                                        Available on orders above ₹500
+                                    </span>
+
+                                </div>
+
+                                <strong>
+                                    FREE
+                                </strong>
+
+                            </div>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PAYMENT -->
+
+                <div class="checkout-card">
+
+                    <div class="checkout-card-heading">
+
+                        <span class="checkout-number">
+                            04
+                        </span>
+
+                        <div>
+
+                            <h2>Payment Method</h2>
+
+                            <p>
+                                Select a simulated payment method.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="payment-options">
+
+
+                        <label class="payment-option">
+
+                            <input
+                                type="radio"
+                                name="payment"
+                                value="card"
+                                checked
+                            >
+
+                            <div>
+
+                                <i class="fa-regular fa-credit-card"></i>
+
+                                <span>
+                                    Credit / Debit Card
+                                </span>
+
+                            </div>
+
+                        </label>
+
+
+                        <label class="payment-option">
+
+                            <input
+                                type="radio"
+                                name="payment"
+                                value="upi"
+                            >
+
+                            <div>
+
+                                <i class="fa-solid fa-mobile-screen-button"></i>
+
+                                <span>
+                                    UPI
+                                </span>
+
+                            </div>
+
+                        </label>
+
+
+                        <label class="payment-option">
+
+                            <input
+                                type="radio"
+                                name="payment"
+                                value="cod"
+                            >
+
+                            <div>
+
+                                <i class="fa-solid fa-money-bill"></i>
+
+                                <span>
+                                    Cash on Delivery
+                                </span>
+
+                            </div>
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- CARD DETAILS -->
+
+                    <div id="card-details"
+                         class="payment-details">
+
+                        <div class="form-group">
+
+                            <label for="card-number">
+                                Card Number
+                            </label>
+
+                            <input
+                                type="text"
+                                id="card-number"
+                                placeholder="1234 5678 9012 3456"
+                                maxlength="19"
+                            >
+
+                        </div>
+
+
+                        <div class="checkout-grid">
+
+                            <div class="form-group">
+
+                                <label for="expiry">
+                                    Expiry Date
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="expiry"
+                                    placeholder="MM/YY"
+                                    maxlength="5"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="cvv">
+                                    CVV
+                                </label>
+
+                                <input
+                                    type="password"
+                                    id="cvv"
+                                    placeholder="123"
+                                    maxlength="3"
+                                >
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- UPI DETAILS -->
+
+                    <div id="upi-details"
+                         class="payment-details"
+                         style="display:none;">
+
+                        <div class="form-group">
+
+                            <label for="upi-id">
+                                UPI ID
+                            </label>
+
+                            <input
+                                type="text"
+                                id="upi-id"
+                                placeholder="example@upi"
+                            >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= RIGHT ================= -->
+
+            <aside class="checkout-right">
+
+
+                <!-- ORDER SUMMARY -->
+
+                <div class="checkout-summary">
+
+                    <h2>
+                        Your Order
+                    </h2>
+
+
+                    <div id="checkout-items">
+
+                        <!-- Products inserted by JavaScript -->
+
+                    </div>
+
+
+                    <div class="summary-divider"></div>
+
+
+                    <div class="summary-row">
+
+                        <span>
+                            Subtotal
+                        </span>
+
+                        <strong id="checkout-subtotal">
+                            ₹0
+                        </strong>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>
+                            Delivery
+                        </span>
+
+                        <strong id="checkout-shipping">
+                            ₹50
+                        </strong>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>
+                            Discount
+                        </span>
+
+                        <strong id="checkout-discount">
+                            ₹0
+                        </strong>
+
+                    </div>
+
+
+                    <!-- GIFT WRAP -->
+
+                    <label class="checkout-gift">
+
+                        <input
+                            type="checkbox"
+                            id="checkout-gift"
+                        >
+
+                        <span>
+
+                            <i class="fa-solid fa-gift"></i>
+
+                            Add Gift Wrapping
+
+                            <small>
+                                +₹50
+                            </small>
+
+                        </span>
+
+                    </label>
+
+
+                    <div class="summary-divider"></div>
+
+
+                    <div class="checkout-total">
+
+                        <span>
+                            Total
+                        </span>
+
+                        <strong id="checkout-total">
+                            ₹0
+                        </strong>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="place-order-btn"
+                    >
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        Place Order
+
+                    </button>
+
+
+                    <p class="secure-checkout">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        Secure simulated checkout
+
+                    </p>
+
+                </div>
+
+
+            </aside>
+
+        </div>
+
+    </form>
+
+</main>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+
+        <div class="footer-column">
+
+            <a href="index.html" class="logo">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                BookNest
+
+            </a>
+
+            <p>
+                Discover books, explore stories,
+                and find your next great read.
+            </p>
+
+            <div class="social-links">
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+
+            <a href="products.html">Books</a>
+
+            <a href="wishlist.html">Wishlist</a>
+
+            <a href="cart.html">Cart</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Categories</h3>
+
+            <a href="products.html?category=fiction">
+                Fiction
+            </a>
+
+            <a href="products.html?category=non-fiction">
+                Non-Fiction
+            </a>
+
+            <a href="products.html?category=children">
+                Children's Books
+            </a>
+
+            <a href="products.html?category=stationery">
+                Stationery
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Customer Service</h3>
+
+            <a href="#">
+                Contact Us
+            </a>
+
+            <a href="#">
+                Shipping & Delivery
+            </a>
+
+            <a href="#">
+                Returns
+            </a>
+
+            <a href="order-tracking.html">
+                Track Order
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 BookNest. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+<script src="checkout.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | BookNest</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+
+<body>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                BookNest
+
+            </a>
+
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="products.html">Books</a>
+                </li>
+
+                <li>
+                    <a href="index.html#categories">Categories</a>
+                </li>
+
+                <li>
+                    <a href="index.html#about">About</a>
+                </li>
+
+                <li>
+                    <a href="index.html#contact">Contact</a>
+                </li>
+
+            </ul>
+
+
+            <div class="nav-icons">
+
+                <a href="products.html" title="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <a href="wishlist.html" title="Wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                </a>
+
+                <a href="cart.html"
+                   class="cart-icon"
+                   title="Cart">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <span id="cart-count">0</span>
+
+                </a>
+
+                <a href="login.html" title="Account">
+                    <i class="fa-solid fa-user"></i>
+                </a>
+
+            </div>
+
+
+            <button class="menu-toggle"
+                    id="menu-toggle">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= LOGIN SECTION ================= -->
+
+    <main class="auth-section">
+
+        <div class="auth-container">
+
+
+            <!-- LEFT SIDE -->
+
+            <div class="auth-intro">
+
+                <div class="auth-book-icon">
+
+                    <i class="fa-solid fa-book-open"></i>
+
+                </div>
+
+                <p class="auth-label">
+                    WELCOME TO BOOKNEST
+                </p>
+
+                <h1>
+                    Your next great
+                    <span>story</span>
+                    starts here.
+                </h1>
+
+                <p class="auth-description">
+
+                    Create your BookNest account to save
+                    your favorite books, manage your cart,
+                    and enjoy a personalized reading experience.
+
+                </p>
+
+
+                <div class="auth-benefits">
+
+                    <div>
+
+                        <i class="fa-solid fa-heart"></i>
+
+                        <span>
+                            Save your favorite books
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        <span>
+                            Manage your shopping cart
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <i class="fa-solid fa-truck"></i>
+
+                        <span>
+                            Track your orders
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT SIDE -->
+
+            <div class="auth-card">
+
+
+                <!-- LOGIN -->
+
+                <div id="login-form-container">
+
+                    <div class="auth-card-heading">
+
+                        <h2>
+                            Welcome Back
+                        </h2>
+
+                        <p>
+                            Sign in to continue to BookNest.
+                        </p>
+
+                    </div>
+
+
+                    <form id="login-form">
+
+
+                        <div class="form-group">
+
+                            <label for="login-email">
+                                Email Address
+                            </label>
+
+                            <div class="input-wrapper">
+
+                                <i class="fa-regular fa-envelope"></i>
+
+                                <input
+                                    type="email"
+                                    id="login-email"
+                                    placeholder="Enter your email"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="login-password">
+                                Password
+                            </label>
+
+                            <div class="input-wrapper">
+
+                                <i class="fa-solid fa-lock"></i>
+
+                                <input
+                                    type="password"
+                                    id="login-password"
+                                    placeholder="Enter your password"
+                                    required
+                                >
+
+                                <button
+                                    type="button"
+                                    class="password-toggle"
+                                    id="login-password-toggle"
+                                >
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-options">
+
+                            <label class="remember-me">
+
+                                <input
+                                    type="checkbox"
+                                    id="remember-me"
+                                >
+
+                                Remember me
+
+                            </label>
+
+
+                            <a href="#"
+                               id="forgot-password">
+
+                                Forgot password?
+
+                            </a>
+
+                        </div>
+
+
+                        <button
+                            type="submit"
+                            class="auth-btn"
+                        >
+
+                            Sign In
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </form>
+
+
+                    <div class="auth-divider">
+
+                        <span>
+                            or
+                        </span>
+
+                    </div>
+
+
+                    <p class="switch-auth">
+
+                        Don't have an account?
+
+                        <button
+                            type="button"
+                            id="show-register"
+                        >
+                            Create Account
+                        </button>
+
+                    </p>
+
+                </div>
+
+
+                <!-- REGISTER -->
+
+                <div id="register-form-container"
+                     style="display: none;">
+
+                    <div class="auth-card-heading">
+
+                        <h2>
+                            Create Account
+                        </h2>
+
+                        <p>
+                            Join the BookNest community.
+                        </p>
+
+                    </div>
+
+
+                    <form id="register-form">
+
+
+                        <div class="form-group">
+
+                            <label for="register-name">
+                                Full Name
+                            </label>
+
+                            <div class="input-wrapper">
+
+                                <i class="fa-regular fa-user"></i>
+
+                                <input
+                                    type="text"
+                                    id="register-name"
+                                    placeholder="Enter your name"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="register-email">
+                                Email Address
+                            </label>
+
+                            <div class="input-wrapper">
+
+                                <i class="fa-regular fa-envelope"></i>
+
+                                <input
+                                    type="email"
+                                    id="register-email"
+                                    placeholder="Enter your email"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="register-password">
+                                Password
+                            </label>
+
+                            <div class="input-wrapper">
+
+                                <i class="fa-solid fa-lock"></i>
+
+                                <input
+                                    type="password"
+                                    id="register-password"
+                                    placeholder="Create a password"
+                                    minlength="6"
+                                    required
+                                >
+
+                                <button
+                                    type="button"
+                                    class="password-toggle"
+                                    id="register-password-toggle"
+                                >
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="confirm-password">
+                                Confirm Password
+                            </label>
+
+                            <div class="input-wrapper">
+
+                                <i class="fa-solid fa-lock"></i>
+
+                                <input
+                                    type="password"
+                                    id="confirm-password"
+                                    placeholder="Confirm your password"
+                                    minlength="6"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <label class="terms-checkbox">
+
+                            <input
+                                type="checkbox"
+                                id="terms"
+                                required
+                            >
+
+                            <span>
+                                I agree to the BookNest
+                                terms and conditions.
+                            </span>
+
+                        </label>
+
+
+                        <button
+                            type="submit"
+                            class="auth-btn"
+                        >
+
+                            Create Account
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </form>
+
+
+                    <div class="auth-divider">
+
+                        <span>
+                            or
+                        </span>
+
+                    </div>
+
+
+                    <p class="switch-auth">
+
+                        Already have an account?
+
+                        <button
+                            type="button"
+                            id="show-login"
+                        >
+                            Sign In
+                        </button>
+
+                    </p>
+
+                </div>
+
+
+                <!-- MESSAGE -->
+
+                <div id="auth-message"
+                     class="auth-message">
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+
+            <div class="footer-column">
+
+                <a href="index.html"
+                   class="logo">
+
+                    <i class="fa-solid fa-book-open"></i>
+
+                    BookNest
+
+                </a>
+
+                <p>
+                    Discover books, explore stories,
+                    and find your next great read.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Quick Links
+                </h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="products.html">Books</a>
+
+                <a href="wishlist.html">Wishlist</a>
+
+                <a href="cart.html">Cart</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Categories
+                </h3>
+
+                <a href="products.html?category=fiction">
+                    Fiction
+                </a>
+
+                <a href="products.html?category=non-fiction">
+                    Non-Fiction
+                </a>
+
+                <a href="products.html?category=children">
+                    Children's Books
+                </a>
+
+                <a href="products.html?category=stationery">
+                    Stationery
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Customer Service
+                </h3>
+
+                <a href="#">
+                    Contact Us
+                </a>
+
+                <a href="#">
+                    Shipping & Delivery
+                </a>
+
+                <a href="#">
+                    Returns
+                </a>
+
+                <a href="order-tracking.html">
+                    Track Order
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 BookNest. All Rights Reserved.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="login.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
